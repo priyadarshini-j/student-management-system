@@ -55,6 +55,13 @@
       "grade": "12",
       "gender": "Female",
       "id": "gd_ziBKgJwg"
+    }, 
+    {
+      "name": "priya",
+      "email": "j.priyaram2005@gmail.com",
+      "grade": "12",
+      "gender": "Female",
+      "id": "gd_ziBKgJwu"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"
