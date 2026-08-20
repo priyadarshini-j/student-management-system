@@ -1,0 +1,61 @@
+.student-form-container {
+    background-color: white;
+    padding: 20px 20px;
+    box-shadow: rgba(0, 0, 0, 0.02) 0px 1px 3px 0px, rgba(27, 31, 35, 0.15) 0px 0px 0px 1px;
+    border-radius: 10px;
+
+}
+
+.student-input-data {
+    margin-top: 20px;
+    font-weight: 700;
+}
+
+.input-data {
+    margin: 10px 0px 10px 0px;
+    width: stretch;
+    padding: 10px 10px;
+    border-radius: 10px;
+    text-align: start;
+    background-color: #eff4f8;
+    border: unset;
+}
+
+.student-drop-down {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    justify-content: space-between;
+
+
+}
+
+.grade-drop-down {
+    display: flex;
+    flex-direction: column;
+    padding: 5px;
+    border-radius: 5px;
+    width: stretch;
+    background-color: #eff4f8;
+
+
+}
+
+.register-button {
+    display: flex;
+    flex-direction: column;
+    margin-top: 20px;
+    gap: 10px;
+}
+
+.button {
+    border-radius: 5px;
+    padding: 10px;
+    background-color: #155ffe;
+    color: white;
+    border: none;
+}
+
+.button:hover {
+    cursor: pointer;
+}

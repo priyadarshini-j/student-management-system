@@ -1,0 +1,33 @@
+.student-list-container {
+    display: flex;
+    margin-top: 20px;
+    flex-direction: column;
+    width: 63%;
+    margin-left: 10px;
+    gap: 10px;
+
+
+}
+
+.student-header {
+    display: flex;
+    font-weight: 800;
+    font-size: 30px;
+    justify-content: space-between;
+    width: 100%;
+
+}
+
+.drop-down {
+    padding: 5px 20px 5px 10px;
+    margin-left: 20px;
+    border-radius: 10px;
+
+}
+
+.student-footer {
+    background-color: #eff4f8;
+    padding: 10px 20px;
+    border-radius: 5px;
+    overflow: hidden;
+}

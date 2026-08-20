@@ -1,0 +1,68 @@
+.table-container {
+    margin-top: 20px;
+    overflow: hidden;
+    box-shadow: rgba(0, 0, 0, 0.02) 0px 1px 3px 0px, rgba(27, 31, 35, 0.15) 0px 0px 0px 1px;
+    border-radius: 10px;
+}
+
+.table-header>th {
+    padding: 10px;
+    border: unset;
+
+}
+
+.table-header {
+    background-color: #eff4f8;
+}
+
+.student-table {
+    width: 100%;
+    border-spacing: unset;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.table-body {
+    background-color: white;
+}
+
+.student-name-column {
+    display: flex;
+    align-items: center;
+}
+
+.initial {
+    width: 40px;
+    height: 40px;
+    background-color: #e5effe;
+    color: blue;
+    margin: 10px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.student-grade {
+    background-color: #eff4f8;
+    width: fit-content;
+    padding: 2px 8px;
+    border-radius: 5px;
+
+}
+
+.student-action {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.student-action>div:hover {
+    cursor: pointer;
+}
+
+.table-body>tr>td{
+    border-bottom: 1px solid #e5e5e5;
+}

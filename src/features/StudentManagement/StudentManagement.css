@@ -1,0 +1,18 @@
+.body-container {
+    flex-direction: column;
+    display: flex;
+    width: 100%;
+    margin: auto;
+    background-color: #fbfbfb;
+}
+
+.main-student-container {
+    display: flex;
+    align-items: baseline;
+    /* justify-content: ; */
+    width: 80%;
+    margin: 20px auto;
+    gap: 30px;
+
+
+}

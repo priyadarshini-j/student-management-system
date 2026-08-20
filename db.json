@@ -1,0 +1,61 @@
+{
+  "students": [
+    {
+      "id": "1",
+      "name": "Aarav dev",
+      "email": "aarav.sharma@example.com",
+      "grade": "10",
+      "gender": "None"
+    },
+    {
+      "id": "2",
+      "name": "Priya dharshini",
+      "email": "priya.iyer@example.com",
+      "grade": "10",
+      "gender": "Female"
+    },
+    {
+      "id": "3",
+      "name": "Karthik Raj",
+      "email": "karthik.raj@example.com",
+      "grade": "12",
+      "gender": "Male"
+    },
+    {
+      "id": "4",
+      "name": "Sneha Nair",
+      "email": "sneha.nair@example.com",
+      "grade": "10",
+      "gender": "Female"
+    },
+    {
+      "id": "5",
+      "name": "Rohan Mehta",
+      "email": "rohan.mehta@example.com",
+      "grade": "12",
+      "gender": "Male"
+    },
+    {
+      "id": "6",
+      "name": "Divya Krishnan",
+      "email": "divya.krishnan@example.com",
+      "grade": "11",
+      "gender": "Female"
+    },
+    {
+      "id": "7",
+      "name": "Arjun Menon",
+      "email": "arjun.menon@example.com",
+      "grade": "10",
+      "gender": "Male"
+    },
+    {
+      "name": "priya",
+      "email": "j.priyaram2005@gmail.com",
+      "grade": "12",
+      "gender": "Female",
+      "id": "gd_ziBKgJwg"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
